@@ -1,0 +1,24 @@
+# Data (documented in data/README.md, never committed)
+data/raw/
+data/own/
+*.bin
+*.iq
+*.cfile
+*.sigmf-data
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Build
+build/
+Debug/
+Release/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
